@@ -34,6 +34,10 @@ In your **game script** (the one you will transpile), import from `py2htsl` for 
 ```python
 from py2htsl import team, player, isFlying, hasTeam, applyLayout, applyPotion, ht_random
 ```
+OR
+```python
+from py2htsl import *
+```
 
 The names you import are **stubs** only; they are never executed at runtime. They only exist so your editor/pyright/mypy doesn’t complain.
 
